@@ -1,5 +1,9 @@
 # The One-Sentence Dev Horror Story — v3
 
+[![make.fun](https://make.fun/badge/u-pad1221-the-one-sentence-dev-horror-story-767a61c9)](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
+[![make.fun](https://make.fun/badge/u-pad1221-the-one-sentence-dev-horror-story-767a61c9/entries)](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
+[![make.fun](https://make.fun/badge/u-pad1221-the-one-sentence-dev-horror-story-767a61c9/prize)](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
+
 Bismillah. Tier-check improvement (v3) of the v2 entry for
 [u-pad1221-the-one-sentence-dev-horror-story-767a61c9](https://make.fun/bounty/u-pad1221-the-one-sentence-dev-horror-story-767a61c9)
 (Growth, program/v1, FREE). Pot $2, top 3 paid ($1 / $0.60 / $0.40).
